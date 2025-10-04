@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Giỏ hàng</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="nav">
+      <div class="container nav-inner">
+        <div class="brand">Trang chủ</div>
+        <div class="menu">
+          <a href="#">💻 Laptops mới</a>
+          <a href="#">🧩 Case - PC</a>
+          <a href="#">🔌 Linh phụ kiện</a>
+          <a href="#">📮 Liên hệ</a>
+        </div>
+        <div class="spacer"></div>
+        <div class="cart-pill">🛒 2 sản phẩm</div>
+      </div>
+    </nav>
+
+    <!-- CART -->
+    <main class="container">
+      <section class="card">
+        <div class="table">
+          <div class="thead">
+            <div>Hình ảnh</div>
+            <div>Tên sản phẩm</div>
+            <div>Đơn giá</div>
+            <div>Số lượng</div>
+            <div>Tổng cộng</div>
+            <div>Thao tác</div>
+          </div>
+
+          <!-- ITEM 1 -->
+          <div class="row">
+            <div class="cell">
+              <img
+                class="thumb"
+                src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=600&auto=format&fit=crop"
+                alt="Laptop"
+              />
+            </div>
+            <div class="cell">
+              <h3 class="name">PlayPC 13H Coffee Lake</h3>
+              <p class="spec">GTX 1050 2GB</p>
+            </div>
+            <div class="cell price">13.990.000₫</div>
+            <div class="cell qty">
+              <div class="qty" aria-label="Số lượng">
+                <button aria-hidden="true">−</button>
+                <input
+                  type="text"
+                  value="1"
+                  inputmode="numeric"
+                  aria-label="Số lượng (chỉ hiển thị)"
+                  readonly
+                />
+                <button aria-hidden="true">+</button>
+              </div>
+            </div>
+            <div class="cell line-total total">13.990.000₫</div>
+            <div class="cell">
+              <button class="action" title="Xóa">🗑️</button>
+            </div>
+          </div>
+
+          <!-- ITEM 2 -->
+          <div class="row">
+            <div class="cell">
+              <img
+                class="thumb"
+                src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?q=80&w=600&auto=format&fit=crop"
+                alt="Laptop khác"
+              />
+            </div>
+            <div class="cell">
+              <h3 class="name">PlayPC 24S Coffee Lake</h3>
+              <p class="spec">GTX 1060 6GB</p>
+            </div>
+            <div class="cell price">24.690.000₫</div>
+            <div class="cell qty">
+              <div class="qty" aria-label="Số lượng">
+                <button aria-hidden="true">−</button>
+                <input
+                  type="text"
+                  value="1"
+                  inputmode="numeric"
+                  aria-label="Số lượng (chỉ hiển thị)"
+                  readonly
+                />
+                <button aria-hidden="true">+</button>
+              </div>
+            </div>
+            <div class="cell line-total total">24.690.000₫</div>
+            <div class="cell">
+              <button class="action" title="Xóa">🗑️</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-footer">
+          <a class="btn" href="#">Tiếp tục mua hàng</a>
+          <div class="total">Tổng cộng: <strong>38.680.000₫</strong></div>
+          <a class="btn btn-primary" href="#">Thanh toán</a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
